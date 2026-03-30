@@ -1,0 +1,5 @@
+{
+  "name": "GraphMind: Interactive Knowledge Explorer",
+  "description": "Transform any topic into a structured, interactive knowledge graph powered by Gemini.",
+  "requestFramePermissions": []
+}
